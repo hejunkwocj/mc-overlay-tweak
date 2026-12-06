@@ -1,0 +1,9 @@
+Package: com.liuyun.mcimport
+Name: MCImport
+Version: 1.0.0
+Architecture: iphoneos-arm
+Description: LiuYun floating pack importer
+Maintainer: liuyun
+Author: liuyun
+Section: Tweaks
+Depends: mobilesubstrate
